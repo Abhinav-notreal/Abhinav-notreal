@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there! 👋 I'm a Student Developer
 
-<!--
-**Abhinav-notreal/Abhinav-notreal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧠 About Me
+- 📐 Interested in Mathematics and Computer Science.
+- 💻 Currently exploring C++ and programming.
+- 🎮 Interested in Game Development and Computer Graphics.
+- 🚀 Working towards becoming a Software Engineer.
 
-Here are some ideas to get you started:
+### 🌱 Currently Learning
+- C++
+- Programming Fundamentals
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 My Goals
+- Build my own video game.
+- Explore 3D graphics and simulations.
+- Become a better problem solver.
+
+### ⚡ Fun Fact
+I enjoy finding different ways to solve mathematical problems!
+
+---
+
+*One step at a time. Always learning.*
